@@ -1,5 +1,5 @@
 {% set name = "opticalglass" %}
-{% set version = "1.2.0" %}
+{% set version = "2.0.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: bee2328232e30c602dac68b093c6b304c698f788673378c1afcefb44de5c4c8f
+  sha256: 373209e9fd0cb0a8e169e7ac4bae1c4adbd43bc71141f1459fdd43e9fc88a9ca
 
 build:
   number: 0
