@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opticalglass
-  version: "2.0.2"
+  version: "2.0.3"
   python_min: "3.12"
   build_number: 0
 
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: cf09c70d67d7e32dc375ef4dfc3d4447056eb200c406011eddb31a8068fa71ab
+  sha256: 0fbaeefa9e2c95e08a9908ab46551bb2019203dfcebc0738d04b8eee7b9fd4d2
 
 build:
   number: ${{ build_number }}
@@ -25,23 +25,22 @@ build:
 requirements:
   host:
     - python ${{ python_min }}.*
-    - setuptools >=83.0.0
-    - setuptools-scm
+    - setuptools >=84.2.1
+    - setuptools-scm >=10.3.4
     - pip
   run:
     - python >=${{ python_min }}
     - zemaxglass >=2.0.1
-    - numpy >=2.5.1
-    - scipy >=1.18.0
-    - matplotlib-base >=3.11.1
-    - pandas >=3.0.5
+    - numpy >=2.5.5
+    - scipy >=1.18.1
+    - matplotlib-base >=3.11.2
+    - pandas >=3.1.2
     - xlrd >=2.0.2
     - openpyxl >=3.1.5
-    - json_tricks >=3.17.3
     - requests >=2.34.2
-    - json_tricks >=3.17.3
+    - json_tricks >=3.18.0
     - pyyaml >=6.0.3
-    - pyside6 >=6.11.1
+    - pyside6 >=6.12.1
 
 tests:
   - python:
