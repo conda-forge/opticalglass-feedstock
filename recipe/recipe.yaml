@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: cf09c70d67d7e32dc375ef4dfc3d4447056eb200c406011eddb31a8068fa71ab
+  sha256: 0fbaeefa9e2c95e08a9908ab46551bb2019203dfcebc0738d04b8eee7b9fd4d2
 
 build:
   number: ${{ build_number }}
