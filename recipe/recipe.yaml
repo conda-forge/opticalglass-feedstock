@@ -58,13 +58,13 @@ about:
   homepage: https://pypi.org/project/opticalglass/
   documentation: https://opticalglass.readthedocs.io/
   description: |
-   OpticalGlass provides a common API for querying refractive index data and other properties to a number of different optical material data sources. These include:
+    OpticalGlass provides a common API for querying refractive index data and other properties to a number of different optical material data sources. These include:
 
-    * Excel spreadsheets published by optical glass manufacturers
-    * Zemax ANSI Glass Format (.agf) files
-    * The `RefractiveIndex.INFO <https://refractiveindex.info>`_ database
+     * Excel spreadsheets published by optical glass manufacturers
+     * Zemax ANSI Glass Format (.agf) files
+     * The `RefractiveIndex.INFO <https://refractiveindex.info>`_ database
 
-   The global function `create_glass <https://opticalglass.readthedocs.io/en/latest/opticalglass.html#opticalglass.glassfactory.create_glass>`_ returns a `glass object <https://opticalglass.readthedocs.io/en/stable/opticalglass.html#opticalglass.opticalmedium.OpticalMedium>`_ given a glass name and, optionally, a catalog name. This glass instance can be queried for refractive index and transmittance values.
+    The global function `create_glass <https://opticalglass.readthedocs.io/en/latest/opticalglass.html#opticalglass.glassfactory.create_glass>`_ returns a `glass object <https://opticalglass.readthedocs.io/en/stable/opticalglass.html#opticalglass.opticalmedium.OpticalMedium>`_ given a glass name and, optionally, a catalog name. This glass instance can be queried for refractive index and transmittance values.
 
   repository: https://github.com/mjhoptics/opticalglass
 
